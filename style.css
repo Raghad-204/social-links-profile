@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body{
+    background-color: hsl(0, 0%, 8%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    background-color: hsl(0, 0%, 12%);  
+    border-radius: 15px;
+    min-width: 20%;
+    min-height: 50vh;
+    padding: 30px 50px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.attribution{
+    position: absolute;
+    bottom: 0;
+    color: white;
+}
+
+img{
+    border-radius: 50%;
+    max-width: 30%;
+}
+h1{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    color: white;
+    
+    margin-bottom: 0%;
+}
+.location{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: hsl(75, 94%, 57%);
+    
+    margin-top: 5%;
+}
+.bio{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: hsl(0, 0%, 100%, 0.7);
+}
+
+a{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    color:white;
+    /* background-color: hsl(0, 59%, 41%); */
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 290px;
+    width: 100%;
+    margin-top: 0px;
+}
+li{
+    background-color: hsl(0, 0%, 20%);
+    backdrop-filter: blur(10px);
+    border-radius: 7px;
+    width: 100%;
+    padding: 13px;
+    display: flex;
+    justify-content: center;
+}
+li:hover{
+    background-color: hsl(75, 94%, 57%, 0.5);
+}
+
+
+.attribution { 
+    font-size: 0.6875rem; text-align: center;
+ }
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+@media (max-width: 775px) {
+
+main{
+   
+    padding: 30px 40px;
+}
+.attribution{
+    visibility: hidden;
+    display: none;
+}
+}
